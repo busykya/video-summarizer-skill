@@ -1,4 +1,7 @@
-# Video Summarizer skill for Claude
+# Video Summarizer: Claude Skill for YouTube, Instagram, X and 1,000+ Sites
+
+**[Website](https://busykya.github.io/video-summarizer-skill/)** · [Install](#install) · [FAQ](#faq)
+
 
 Give Claude a link to **any online video** and get a summary you can check: a
 TL;DR, timestamped key points, sections, numbers and claims, and action items.
@@ -20,6 +23,13 @@ By **Prabhat Kumar Malviya** ([@busykya](https://github.com/busykya)). MIT.
 5. **Blocked network**: paste the transcript or attach a .srt/.vtt file.
 
 ## Install
+
+**Claude Code, as a plugin:**
+
+```text
+/plugin marketplace add busykya/video-summarizer-skill
+/plugin install video-summarizer@busykya-video
+```
 
 Paste into Claude:
 
@@ -63,3 +73,22 @@ python3 video-summarizer/transcript.py "<URL>" --chunk-minutes 10 --json
 - Login-only videos use your browser's existing sign-in on your own computer
   (`--cookies-from-browser chrome`). The skill never asks for passwords.
 - Downloaded audio is only for transcription and stays in a temp folder.
+
+## FAQ
+
+**Can Claude summarize a YouTube video from its link?**
+Yes, with this skill. It reads the video's captions, or transcribes the audio when there are none.
+
+**Does it work with Instagram reels and X videos?**
+Yes, after a one-time install of yt-dlp, faster-whisper and ffmpeg.
+
+**Does it work in Hindi?**
+Yes. It handles Hindi and Hinglish, and can transcribe straight to English.
+
+**Is my audio uploaded for transcription?**
+No. Speech-to-text runs on your own computer. Claude then reads the transcript to write the summary.
+
+## Related projects
+
+- [Ads Audit Optimizer: Google Ads and Meta Ads audit skills](https://github.com/busykya/ads-audit-optimizer)
+- [Lead Generation Audit skill for Meta and Google Ads](https://github.com/busykya/lead-gen-research-audit-skill)

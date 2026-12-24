@@ -1,0 +1,16 @@
+{
+  "name": "busykya-video",
+  "description": "Video Summarizer Skill for Claude: YouTube and 1,000+ Sites",
+  "owner": {
+    "name": "Prabhat Kumar Malviya",
+    "url": "https://github.com/busykya"
+  },
+  "plugins": [
+    {
+      "name": "video-summarizer",
+      "source": "./",
+      "description": "Free Claude skill to summarize YouTube videos, Instagram reels, X posts, uploaded files and 1,000+ sites. Timestamps, key points, local Whisper transcription, Hindi.",
+      "category": "productivity"
+    }
+  ]
+}

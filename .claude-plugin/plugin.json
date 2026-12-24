@@ -1,0 +1,24 @@
+{
+  "name": "video-summarizer",
+  "version": "1.0.0",
+  "description": "Free Claude skill to summarize YouTube videos, Instagram reels, X posts, uploaded files and 1,000+ sites. Timestamps, key points, local Whisper transcription, Hindi.",
+  "author": {
+    "name": "Prabhat Kumar Malviya",
+    "url": "https://github.com/busykya"
+  },
+  "homepage": "https://busykya.github.io/video-summarizer-skill/",
+  "repository": "https://github.com/busykya/video-summarizer-skill",
+  "license": "MIT",
+  "keywords": [
+    "claude-skills",
+    "video-summarizer",
+    "youtube",
+    "transcription",
+    "whisper",
+    "yt-dlp",
+    "hindi"
+  ],
+  "skills": [
+    "./video-summarizer/"
+  ]
+}
