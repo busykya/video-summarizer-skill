@@ -92,3 +92,7 @@ No. Speech-to-text runs on your own computer. Claude then reads the transcript t
 
 - [Ads Audit Optimizer: Google Ads and Meta Ads audit skills](https://github.com/busykya/ads-audit-optimizer)
 - [Lead Generation Audit skill for Meta and Google Ads](https://github.com/busykya/lead-gen-research-audit-skill)
+
+## More free tools
+
+Need help writing the prompt? Try the free [AI prompt generator](https://www.brandmanthan.com/ai-prompt-generator/) from [BrandManthan](https://www.brandmanthan.com/), a digital marketing consultancy in Mumbai.
